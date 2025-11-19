@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #779e88ab;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+}
+
+.container-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background-color: #1B2331;
+    height: 550px;
+    width: 600px;
+    border: 4px solid white;
+    padding: 50px;
+    gap: 20px;
+    border-radius: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.container-content span {
+    color: #3CBE75
+}
+
+.container-content h1 {
+    font-size: 50px;
+    color: white;
+    justify-content: flex-start;
+}
+
+.container-content p {  
+    color: #616E72;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-shadow: 2px 3px 0px rgba(0,0,0,0.4);
+}
+
+.password-btn {
+   background-color:#3CBE75;
+   padding: 10px 20px;
+   border: none;
+   border-radius:10px;
+   font-weight: bold;
+   color: rgba(255, 255, 255, 0.756) ;
+   font-size: 20px;
+   margin-top: 30px;
+   cursor: pointer;
+   transition: all 0.25s ease;
+}
+
+.password-btn:hover {
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    transform:scale(1.05);
+    color: white ;
+    background-color:#2b9057;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 20px 0;
+}
+
+.the-passwords {
+    display: flex;
+    gap: 30px;
+}
+
+.password1, .password2 {
+    padding: 20px 20px;
+    width: 200px;
+    background-color: #2a3547f9;
+    border-radius: 10px;
+    color: white;
+    letter-spacing: 1px;
+    font-weight: 200;
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.4);
+}
